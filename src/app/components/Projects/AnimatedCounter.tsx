@@ -1,7 +1,10 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import styles from './animatedCounter.module.scss';
+// If you don't have a CSS module type definition, add this file:
+// a:\cancun\goldmenu\src\app\components\Projects\animatedCounter.module.scss.d.ts
+// declare const styles: { [key: string]: string }; export default styles;
+import styles from './AnimatedCounter.module.scss'; // ✅ Nome corrigido
 
 
 
